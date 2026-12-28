@@ -5,8 +5,11 @@
 Desenvolvo aplicações web com PHP e Laravel, do banco de dados ao deploy em servidores Linux. Também trabalho com monitoramento de infraestrutura e bancos de dados.
 
 - 🚀 Projeto principal: **VendaBoa**, um sistema de PDV SaaS multi-tenant
+- 🩺 Projeto recente: **Minhas Consultas**, agenda e prontuário para terapeutas de Auriculoterapia
+- 💼 Analista na área de Dados na **Azcorp Tech**, onde desenvolvi um módulo de relatórios integrado ao Zabbix
 - 📊 Monitoramento com Prometheus, Zabbix e alertas no Microsoft Teams
 - ☁️ Deploy em Ubuntu (Oracle Cloud) e AWS
+- 🎓 Cursando Análise e Desenvolvimento de Sistemas (Anhanguera)
 
 ## 🛠 Habilidades
 
@@ -15,6 +18,7 @@ Desenvolvo aplicações web com PHP e Laravel, do banco de dados ao deploy em se
 <p>
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/php/php-original.svg" height="40" alt="PHP" title="PHP" />&nbsp;
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/laravel/laravel-original.svg" height="40" alt="Laravel" title="Laravel" />&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/livewire/livewire-original.svg" height="40" alt="Livewire" title="Livewire" />&nbsp;
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/composer/composer-original.svg" height="40" alt="Composer" title="Composer" />&nbsp;
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" height="40" alt="Node.js" title="Node.js" />&nbsp;
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="40" alt="Python" title="Python" />&nbsp;
@@ -39,7 +43,8 @@ Desenvolvo aplicações web com PHP e Laravel, do banco de dados ao deploy em se
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" height="40" alt="PostgreSQL" title="PostgreSQL" />&nbsp;
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" height="40" alt="MySQL" title="MySQL" />&nbsp;
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/microsoftsqlserver/microsoftsqlserver-plain.svg" height="40" alt="SQL Server" title="SQL Server" />&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/sqlite/sqlite-original.svg" height="40" alt="SQLite" title="SQLite" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/sqlite/sqlite-original.svg" height="40" alt="SQLite" title="SQLite" />&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/supabase/supabase-original.svg" height="40" alt="Supabase" title="Supabase" />
 </p>
 
 **DevOps e ferramentas**
@@ -52,16 +57,38 @@ Desenvolvo aplicações web com PHP e Laravel, do banco de dados ao deploy em se
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/grafana/grafana-original.svg" height="40" alt="Grafana" title="Grafana" />&nbsp;
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" height="40" alt="Git" title="Git" />&nbsp;
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/gitlab/gitlab-original.svg" height="40" alt="GitLab" title="GitLab" />&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/githubactions/githubactions-original.svg" height="40" alt="GitHub Actions" title="GitHub Actions" />&nbsp;
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" height="40" alt="VS Code" title="VS Code" />
 </p>
 
 ## 💼 Projetos
 
+### ⭐ Destaques
+
+| Projeto | Descrição | Tecnologias |
+| --- | --- | --- |
+| [**Minhas Consultas**](https://github.com/DouglasReiz/Minhas-Consultas) | Gestão de pacientes, agenda e atendimentos. O paciente preenche a anamnese por link exclusivo, os dados são criptografados e o terapeuta recebe um alerta | Laravel 13, Livewire 4, Tailwind CSS, PostgreSQL, Pest |
+| [**VendaBoa**](https://vendaboalanding.netlify.app/) | PDV SaaS multi-tenant com frente de caixa e gestão administrativa ([demo](https://venda-boa-pdv.netlify.app/#/)) | Laravel, JavaScript |
+
+### 🧰 Sistemas e ferramentas
+
+| Projeto | Descrição | Tecnologias |
+| --- | --- | --- |
+| [**Facilite**](https://github.com/DouglasReiz/Controle-financeiro) | Controle de orçamento mensal e anual, em arquitetura MVC | PHP |
+| [**HourBank**](https://github.com/DouglasReiz/hourbank) | Gestão de banco de horas da equipe para gestores | PHP |
+| [**Sys-monitor**](https://github.com/DouglasReiz/Sys-monitor) | Monitor de CPU, memória, disco e rede no Windows | Python |
+
+### 🌐 Sites
+
 | Projeto | Descrição |
 | --- | --- |
-| [**VendaBoa**](https://vendaboalanding.netlify.app/) | Sistema de PDV SaaS multi-tenant |
 | [**Mila Esthetica**](https://milaesthetica.com.br/) | Site para o negócio Mila Esthetica |
 | [**Sherlock Vazamentos**](https://sherlockvazamentos.com.br/) | Site para a Sherlock Vazamentos |
+| [**Cisne Fotografia**](https://github.com/DouglasReiz/CisneFotografia) | Site para a Cisne Fotografia |
+
+## 📜 Certificações
+
+Docker (criação e gestão de containers) · DevOps com Docker · Linux Onboarding (CLI)
 
 ## 📈 Atividade
 
